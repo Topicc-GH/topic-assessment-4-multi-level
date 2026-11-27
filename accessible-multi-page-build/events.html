@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AdventureYEG</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/author.css">
+</head>
+<body>
+
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+
+        <h1><a href="index.html" class="site-logo" aria-label="AdventureYEG-home">Adventure<span>YEG</span></a></h1>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-links" data-nav-toggle>
+            <span class="menu-icon" aria-hidden="true"></span> <!-- Created a mobile nav button for mobile only -->
+        </button>
+
+        <nav class="nav-bar" aria-label="Primary"> 
+            <ul class="primary-links" id="primary-links"> <!-- Nav list for links -->
+                <li> <!-- Nav item for links -->
+                    <button class="nav-trigger" type="button" id="events-trigger" 
+                    aria-expanded="false" aria-controls="events-panel" data-menu-toggle>
+                        Events
+                        <svg class="chevron" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                        <path d="M303.5 473C312.9 482.4 328.1 482.4 337.4 473L537.4 273C546.8 263.6 546.8 248.4 
+                        537.4 239.1C528 229.8 512.8 229.7 503.5 239.1L320.5 422.1L137.5 239.1C128.1 229.7 112.9 
+                        229.7 103.6 239.1C94.3 248.5 94.2 263.7 103.6 273L303.6 473z"/>
+                    </svg>
+                </button>
+                <div class="mega-menu ev" id="events-panel" role="group" aria-labelledby="events-trigger" hidden> <!-- Mega menu panel -->
+                <div class="mega-menu-inner"> <!-- Mega Menu inner panel for a container -->
+                    <section class="mega-column" aria-labelledby="events-browse-heading"> <!-- Mega column for aligned in column labelled items -->
+                        <h2 class="mega-label" id="events-browse-heading">Browse Events</h2> 
+                            <h3 class="mega-subheading">Happening now</h3> 
+                                <a class="menu-card-link" href="events.html" aria-current="page">
+                                    <span class="menu-link-title">Free events</span>
+                                    <span class="menu-link-description">No-cost happenings across Edmonton, every week</span></a>
+                                <a class="menu-card-link" href="#"><span class="menu-link-title">This Weekend</span>
+                                    <span class="menu-link-description">What’s on right now across Edmonton</span></a>
+                            <h3 class="mega-subheading">Upcoming</h3>
+                                <a class="menu-card-link" href="#"><span class="menu-link-title">This Month</span>
+                                    <span class="menu-link-description">Plan ahead with the full monthly calendar</span></a>
+                                <a class="menu-card-link" href="#"><span class="menu-link-title">Family Friendly</span>
+                                    <span class="menu-link-description">Activities for all ages, from toddlers to grandparents</span></a>
+                    </section>
+
+            <section class="mega-column" aria-labelledby="events-explore-heading"> 
+                <h2 class="mega-label" id="events-explore-heading">Explore more</h2>
+                    <h3 class="mega-subheading">Outdoor</h3>
+                        <a class="menu-card-link" href="#">
+                            <span class="menu-link-title">Outdoor Adventures</span></a>
+                        <a class="menu-card-link" href="#">
+                            <span class="menu-link-title">Sports and Fitness</span>
+                            <span class="menu-link-description">Runs, tournaments, and active community events</span></a>
+                        <a class="menu-card-link" href="#">
+                            <span class="menu-link-title">Community Gatherings</span>
+                            <span class="menu-link-description">Neighbourhood meet-ups and local celebrations</span></a>
+                        <a class="menu-card-link" href="#">
+                            <span class="menu-link-title">Arts and Culture</span>
+                            <span class="menu-link-description">Gallery openings, performances, and workshops</span></a>
+            </section>
+
+            <section class="mega-column featured-column" aria-labelledby="events-featured-heading">
+                <h2 class="mega-label" id="events-featured-heading">Featured</h2>
+                    <a class="featured-event" href="#">
+                         <span class="event-tag">Free</span>
+                     <span class="menu-link-title">Edmonton Public Library Maker Night</span>
+                     <span class="menu-link-description">Fridays, 6 – 9 pm · Stanley A. Milner Library</span>
+                    </a>
+                </section>
+             </div>
+         </div>
+                </li>
+
+                <li><button class="nav-trigger green" type="button" id="seasonal-trigger" 
+                    aria-expanded="false" aria-controls="seasonal-panel" data-menu-toggle>Seasonal 
+                    <svg class="chevron" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                        <path d="M303.5 473C312.9 482.4 328.1 482.4 337.4 473L537.4 273C546.8 263.6 546.8 248.4 
+                        537.4 239.1C528 229.8 512.8 229.7 503.5 239.1L320.5 422.1L137.5 239.1C128.1 229.7 112.9 
+                        229.7 103.6 239.1C94.3 248.5 94.2 263.7 103.6 273L303.6 473z"/>
+                    </svg>
+                </button>
+
+            <div class="mega-menu se" id="seasonal-panel" role="group" aria-labelledby="seasonal-trigger" hidden>
+                <div class="mega-menu-inner">
+                    <section class="mega-column" aria-labelledby="seasonal-browse-heading">
+                        <h2 class="mega-label" id="seasonal-browse-heading">Browse Seasons</h2>
+                            <h3 class="mega-subheading">Active Now</h3>
+                            <a class="menu-card-link" href="seasonal.html">
+                                <span class="menu-link-title">Fall and Halloween</span>
+                                <span class="menu-link-description">Pumpkin patches, haunted trails, and harvest markets</span></a>
+                            <a class="menu-card-link" href="#">
+                                <span class="menu-link-title">Winter Festivities</span>
+                                <span class="menu-link-description">Holiday markets, ice skating, and winter light displays</span></a>
+                            <h3 class="mega-subheading">Coming Up</h3>
+                            <a class="menu-card-link" href="#">
+                                <span class="menu-link-title">Spring Events</span>
+                                <span class="menu-link-description">Farmers markets, garden tours, and outdoor openings</span></a>
+                            <a class="menu-card-link" href="#">
+                                <span class="menu-link-title">Summer Activities</span>
+                                <span class="menu-link-description">Festivals, outdoor concerts, and river valley adventures</span></a>
+                    </section>
+          
+                <section class="mega-column" aria-labelledby="seasonal-fall-heading">
+                    <h2 class="mega-label" id="seasonal-fall-heading">Fall and Halloween</h2>
+                        <h3 class="mega-subheading">Farm and Fields</h3>
+                        <a class="menu-card-link" href="#">
+                            <span class="menu-link-title">Pumpkin Patches</span>
+                            <span class="menu-link-description">Pick-your-own farms and family corn mazes near the city</span></a>
+                        <a class="menu-card-link" href="#">
+                            <span class="menu-link-title">Corn Mazes</span>
+                            <span class="menu-link-description">Family fun in the fields just outside the city</span></a>
+
+                            <h3 class="mega-subheading">After Dark</h3>
+                        <a class="menu-card-link" href="#">
+                            <span class="menu-link-title">Haunted Trails</span>
+                            <span class="menu-link-description">Edmonton's scariest after-dark experiences for thrill seekers</span></a>
+                        <a class="menu-card-link" href="#">
+                            <span class="menu-link-title">Ghost Tours</span>
+                            <span class="menu-link-description">Guided walks through Edmonton's most haunted locations</span></a>
+
+                             <h3 class="mega-subheading">Shop and Taste</h3>
+                        <a class="menu-card-link" href="#">
+                            <span class="menu-link-title">Harvest Markets</span>
+                            <span class="menu-link-description">Local produce, baked goods, and seasonal handmade crafts</span></a>
+                </section>
+            
+            <section class="mega-column featured-column" aria-labelledby="seasonal-featured-heading">
+                <h2 class="mega-label" id="seasonal-featured-heading">Featured</h2>
+                    <a class="featured-seasonal" href="#"><span class="event-tag">Oct 18 - 31</span>
+                        <span class="menu-link-title">Fort Edmonton Haunted Grounds</span>
+                        <span class="menu-link-description">Nightly from 7 pm · Fort Edmonton Park</span></a>
+            </section>
+        </div>
+      </div>
+                </li>
+
+                <li><button class="nav-trigger orange" type="button" id="festivals-trigger" 
+                    aria-expanded="false" aria-controls="festivals-panel" data-menu-toggle>Festivals 
+                    <svg class="chevron" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                        <path d="M303.5 473C312.9 482.4 328.1 482.4 337.4 473L537.4 273C546.8 263.6 546.8 248.4 
+                        537.4 239.1C528 229.8 512.8 229.7 503.5 239.1L320.5 422.1L137.5 239.1C128.1 229.7 112.9 
+                        229.7 103.6 239.1C94.3 248.5 94.2 263.7 103.6 273L303.6 473z"/>
+                    </svg>
+                </button>
+
+        <div class="mega-menu fe" id="festivals-panel" role="group" aria-labelledby="festivals-trigger" hidden>
+            <div class="mega-menu-inner">
+            <section class="mega-column" aria-labelledby="festivals-browse-heading">
+                <h2 class="mega-label" id="festivals-browse-heading">Browse Festivals</h2>
+                    <h3 class="mega-subheading">Popular</h3>
+                <a class="menu-card-link" href="#">
+                    <span class="menu-link-title">Music and Arts</span>
+                    <span class="menu-link-description">Live concerts, gallery openings, and street performance festivals</span></a>
+                <a class="menu-card-link" href="#">
+                    <span class="menu-link-title">Food and Drink</span>
+                    <span class="menu-link-description">Food truck showdowns, craft beer tastings, and culinary tours</span></a>
+                    <h3 class="mega-subheading">More</h3>
+                <a class="menu-card-link" href="#">
+                    <span class="menu-link-title">Cultural</span>
+                    <span class="menu-link-description">Heritage festivals celebrating Edmonton's diverse communities</span></a>
+                <a class="menu-card-link" href="#">
+                    <span class="menu-link-title">Film and Comedy</span>
+                    <span class="menu-link-description">Indie film showcases, comedy nights, and open-mic events</span></a>
+            </section>
+
+          <section class="mega-column" aria-labelledby="festivals-food-heading">
+            <h2 class="mega-label" id="festivals-food-heading">Food &amp; Drink</h2>
+                <h3 class="mega-subheading">Food</h3>
+            <a class="menu-card-link" href="#"><span class="menu-link-title">Taste of Edmonton</span>
+                <span class="menu-link-description">July 18 - 27 · Free entry · Churchill Square</span></a>
+            <a class="menu-card-link" href="#"><span class="menu-link-title">YEG Food Truck Frenzy</span>
+                <span class="menu-link-description">August 10 · 11 am - 8 pm · MacEwan University</span></a>
+                <h3 class="mega-subheading">Drink</h3>
+            <a class="menu-card-link" href="#"><span class="menu-link-title">YEG Craft Beer Festival</span>
+                <span class="menu-link-description">August 24 · 12 pm - 9 pm · Rogers Place Plaza</span></a>
+                <h3 class="mega-subheading">Markets</h3>
+            <a class="menu-card-link" href="#"><span class="menu-link-title">Whyte Ave Night Market</span>
+                <span class="menu-link-description">Every Friday · 5 - 10 pm · Old Strathcona</span></a>
+          </section>
+
+          <section class="mega-column featured-column" aria-labelledby="festivals-heritage-heading">
+            <h2 class="mega-label" id="festivals-heritage-heading">Featured</h2>
+            <a class="featured-festival" href="#">
+                <span class="event-tag">Free - Aug 3 - 5</span>
+                <span class="menu-link-title">Edmonton Heritage Days</span>
+                <span class="menu-link-description">Heritage Amphitheatre · William Hawrelak Park</span>
+            </a>
+          </section>
+
+        </div>
+      </div>
+                </li>
+                <li><button class="nav-trigger" type="button"
+                    aria-expanded="false" aria-controls="seasonal-panel">Outdoors</button></li>
+                <li><button class="nav-trigger" type="button" 
+                    aria-expanded="false" aria-controls="seasonal-panel">About</button></li>
+            </ul> <!-- End of Nav list/item -->
+    </nav> 
+  </header>
+
+  <nav aria-label="Breadcrumbs">
+    <ol>
+      <li><a href="index.html">Home</a></li>
+      <li aria-current="page"><a href="Events">Events</a></li>
+    </ol>
+  </nav>
+
+  <main id="main-content">
+    <section class="hero">
+            <span class="text">— Events</span>
+            <h2 class="fall">Free Events in Edmonton</h2>
+            <p>No tickets, no cover charge. Great things to do every week.</p>
+            </section>
+    
+    <section class="listings">
+    <div class="flex-layout"> 
+        <div class="event-card">
+            <img src="img/events/the-stage-with-space.avif" alt="Space of Variation stage with multiple people">
+                    <div class="card-des">
+                        <p>Every Sunday, Jun - Aug, 7 pm</p>
+                        <h3 class="place">Hawrelak Park Summer Concert Series</h3>
+                        <div class="location">
+                            <div class="location-left">
+                            <svg class="svg-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14" fill="none">
+                                <path d="M3.85 5.52553C3.85 3.84334 5.24344 2.4499 7 2.4499C8.75657 2.4499 10.15 3.84334 10.15 5.52553C10.15
+                                 6.52303 9.62938 7.74584 8.86157 8.96209C8.3055 9.82647 7.6831 10.6463 7 11.4143C6.31704 10.6462 5.69465 
+                                 9.82637 5.13844 8.96209C4.37063 7.74803 3.85 6.52303 3.85 5.52553ZM7 1.3999C4.68125 1.3999 2.8 3.24615 
+                                 2.8 5.52553C2.8 8.13521 5.42938 11.2633 6.5275 12.4555C6.587 12.5219 6.65984 12.5751 6.74125 12.6114C6.82267 
+                                 12.6478 6.91083 12.6666 7 12.6666C7.08917 12.6666 7.17734 12.6478 7.25876 12.6114C7.34017 12.5751 7.413 12.5219
+                                  7.4725 12.4555C8.57063 11.2633 11.2 8.13521 11.2 5.52553C11.2 3.24615 9.31875 1.3999 7 1.3999ZM6.3 5.5999C6.3 
+                                  5.41425 6.37375 5.2362 6.50503 5.10493C6.6363 4.97365 6.81435 4.8999 7 4.8999C7.18565 4.8999 7.3637 4.97365 7.49498 
+                                  5.10493C7.62625 5.2362 7.7 5.41425 7.7 5.5999C7.7 5.78555 7.62625 5.9636 7.49498 6.09488C7.3637 6.22615 7.18565
+                                   6.2999 7 6.2999C6.81435 6.2999 6.6363 6.22615 6.50503 6.09488C6.37375 5.9636 6.3 5.78555 6.3 5.5999ZM8.75 
+                                   5.5999C8.75 5.13577 8.56563 4.69065 8.23744 4.36247C7.90925 4.03428 7.46413 3.8499 7 3.8499C6.53587 3.8499 
+                                   6.09075 4.03428 5.76257 4.36247C5.43438 4.69065 5.25 5.13577 5.25 5.5999C5.25 6.06403 5.43438 6.50915 5.76257 
+                                   6.83734C6.09075 7.16553 6.53587 7.3499 7 7.3499C7.46413 7.3499 7.90925 7.16553 8.23744 6.83734C8.56563 6.50915 
+                                   8.75 6.06403 8.75 5.5999Z" fill="#7A92A4"/>
+                                </svg>
+                            <p>Hawrelak Park Amphitheatre</p>
+                            </div>
+                                <a href="#">Free</a>
+                            </div>
+                        </div>
+                    </div>
+
+        <div class="event-card">
+            <img src="img/events/downtown-festival-at-midnight.avif" alt="A downtown festival happened with bright lights in Edmonton">
+                    <div class="card-des">
+                        <p>Every Friday, May - Sep, 5 - 10 pm</p>
+                        <h3>Whyte Ave Night Market</h3>
+                        <div class="location">
+                            <div class="location-left">
+                            <svg class="svg-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14" fill="none">
+                                <path d="M3.85 5.52553C3.85 3.84334 5.24344 2.4499 7 2.4499C8.75657 2.4499 10.15 3.84334 10.15 5.52553C10.15
+                                 6.52303 9.62938 7.74584 8.86157 8.96209C8.3055 9.82647 7.6831 10.6463 7 11.4143C6.31704 10.6462 5.69465 
+                                 9.82637 5.13844 8.96209C4.37063 7.74803 3.85 6.52303 3.85 5.52553ZM7 1.3999C4.68125 1.3999 2.8 3.24615 
+                                 2.8 5.52553C2.8 8.13521 5.42938 11.2633 6.5275 12.4555C6.587 12.5219 6.65984 12.5751 6.74125 12.6114C6.82267 
+                                 12.6478 6.91083 12.6666 7 12.6666C7.08917 12.6666 7.17734 12.6478 7.25876 12.6114C7.34017 12.5751 7.413 12.5219
+                                  7.4725 12.4555C8.57063 11.2633 11.2 8.13521 11.2 5.52553C11.2 3.24615 9.31875 1.3999 7 1.3999ZM6.3 5.5999C6.3 
+                                  5.41425 6.37375 5.2362 6.50503 5.10493C6.6363 4.97365 6.81435 4.8999 7 4.8999C7.18565 4.8999 7.3637 4.97365 7.49498 
+                                  5.10493C7.62625 5.2362 7.7 5.41425 7.7 5.5999C7.7 5.78555 7.62625 5.9636 7.49498 6.09488C7.3637 6.22615 7.18565
+                                   6.2999 7 6.2999C6.81435 6.2999 6.6363 6.22615 6.50503 6.09488C6.37375 5.9636 6.3 5.78555 6.3 5.5999ZM8.75 
+                                   5.5999C8.75 5.13577 8.56563 4.69065 8.23744 4.36247C7.90925 4.03428 7.46413 3.8499 7 3.8499C6.53587 3.8499 
+                                   6.09075 4.03428 5.76257 4.36247C5.43438 4.69065 5.25 5.13577 5.25 5.5999C5.25 6.06403 5.43438 6.50915 5.76257 
+                                   6.83734C6.09075 7.16553 6.53587 7.3499 7 7.3499C7.46413 7.3499 7.90925 7.16553 8.23744 6.83734C8.56563 6.50915 
+                                   8.75 6.06403 8.75 5.5999Z" fill="#7A92A4"/>
+                                </svg>
+                            <p>Whyte Avenue, Old Strathcona</p>
+                            </div>
+                                <a href="#">Free</a>
+                            </div>
+                        </div>
+                    </div>
+
+        <div class="event-card">
+            <img src="img/events/farmers-market-bounty-in-a-box.avif" alt="A box filled with fresh produce from a farmers market">
+                    <div class="card-des">
+                        <p>Every Saturday, 8 am - 3 pm</p>
+                        <h3>Old Strathcona Farmers Market</h3>
+                        <div class="location">
+                            <div class="location-left">
+                            <svg class="svg-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14" fill="none">
+                                <path d="M3.85 5.52553C3.85 3.84334 5.24344 2.4499 7 2.4499C8.75657 2.4499 10.15 3.84334 10.15 5.52553C10.15
+                                 6.52303 9.62938 7.74584 8.86157 8.96209C8.3055 9.82647 7.6831 10.6463 7 11.4143C6.31704 10.6462 5.69465 
+                                 9.82637 5.13844 8.96209C4.37063 7.74803 3.85 6.52303 3.85 5.52553ZM7 1.3999C4.68125 1.3999 2.8 3.24615 
+                                 2.8 5.52553C2.8 8.13521 5.42938 11.2633 6.5275 12.4555C6.587 12.5219 6.65984 12.5751 6.74125 12.6114C6.82267 
+                                 12.6478 6.91083 12.6666 7 12.6666C7.08917 12.6666 7.17734 12.6478 7.25876 12.6114C7.34017 12.5751 7.413 12.5219
+                                  7.4725 12.4555C8.57063 11.2633 11.2 8.13521 11.2 5.52553C11.2 3.24615 9.31875 1.3999 7 1.3999ZM6.3 5.5999C6.3 
+                                  5.41425 6.37375 5.2362 6.50503 5.10493C6.6363 4.97365 6.81435 4.8999 7 4.8999C7.18565 4.8999 7.3637 4.97365 7.49498 
+                                  5.10493C7.62625 5.2362 7.7 5.41425 7.7 5.5999C7.7 5.78555 7.62625 5.9636 7.49498 6.09488C7.3637 6.22615 7.18565
+                                   6.2999 7 6.2999C6.81435 6.2999 6.6363 6.22615 6.50503 6.09488C6.37375 5.9636 6.3 5.78555 6.3 5.5999ZM8.75 
+                                   5.5999C8.75 5.13577 8.56563 4.69065 8.23744 4.36247C7.90925 4.03428 7.46413 3.8499 7 3.8499C6.53587 3.8499 
+                                   6.09075 4.03428 5.76257 4.36247C5.43438 4.69065 5.25 5.13577 5.25 5.5999C5.25 6.06403 5.43438 6.50915 5.76257 
+                                   6.83734C6.09075 7.16553 6.53587 7.3499 7 7.3499C7.46413 7.3499 7.90925 7.16553 8.23744 6.83734C8.56563 6.50915 
+                                   8.75 6.06403 8.75 5.5999Z" fill="#7A92A4"/>
+                                </svg>
+                            <p>Old Strathcona</p>
+                            </div>
+                                <a href="#">Free</a>
+                            </div>
+                        </div>
+                    </div>
+        </div>
+        <div class="flex-layout">
+        <div class="event-card">
+            <img src="img/events/busy-library-during-event.avif" alt="A silent library lighten up the desks in Edmonton Public Library">
+                    <div class="card-des">
+                        <p>Every Friday, 6 - 9 pm</p>
+                        <h3 class="place">Edmonton Public Library Maker Night</h3>
+                        <div class="location">
+                            <div class="location-left">
+                            <svg class="svg-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14" fill="none">
+                                <path d="M3.85 5.52553C3.85 3.84334 5.24344 2.4499 7 2.4499C8.75657 2.4499 10.15 3.84334 10.15 5.52553C10.15
+                                 6.52303 9.62938 7.74584 8.86157 8.96209C8.3055 9.82647 7.6831 10.6463 7 11.4143C6.31704 10.6462 5.69465 
+                                 9.82637 5.13844 8.96209C4.37063 7.74803 3.85 6.52303 3.85 5.52553ZM7 1.3999C4.68125 1.3999 2.8 3.24615 
+                                 2.8 5.52553C2.8 8.13521 5.42938 11.2633 6.5275 12.4555C6.587 12.5219 6.65984 12.5751 6.74125 12.6114C6.82267 
+                                 12.6478 6.91083 12.6666 7 12.6666C7.08917 12.6666 7.17734 12.6478 7.25876 12.6114C7.34017 12.5751 7.413 12.5219
+                                  7.4725 12.4555C8.57063 11.2633 11.2 8.13521 11.2 5.52553C11.2 3.24615 9.31875 1.3999 7 1.3999ZM6.3 5.5999C6.3 
+                                  5.41425 6.37375 5.2362 6.50503 5.10493C6.6363 4.97365 6.81435 4.8999 7 4.8999C7.18565 4.8999 7.3637 4.97365 7.49498 
+                                  5.10493C7.62625 5.2362 7.7 5.41425 7.7 5.5999C7.7 5.78555 7.62625 5.9636 7.49498 6.09488C7.3637 6.22615 7.18565
+                                   6.2999 7 6.2999C6.81435 6.2999 6.6363 6.22615 6.50503 6.09488C6.37375 5.9636 6.3 5.78555 6.3 5.5999ZM8.75 
+                                   5.5999C8.75 5.13577 8.56563 4.69065 8.23744 4.36247C7.90925 4.03428 7.46413 3.8499 7 3.8499C6.53587 3.8499 
+                                   6.09075 4.03428 5.76257 4.36247C5.43438 4.69065 5.25 5.13577 5.25 5.5999C5.25 6.06403 5.43438 6.50915 5.76257 
+                                   6.83734C6.09075 7.16553 6.53587 7.3499 7 7.3499C7.46413 7.3499 7.90925 7.16553 8.23744 6.83734C8.56563 6.50915 
+                                   8.75 6.06403 8.75 5.5999Z" fill="#7A92A4"/>
+                                </svg>
+                            <p>Stanley A. Milner Library</p>
+                            </div>
+                                <a href="#">Free</a>
+                            </div>
+                        </div>
+                    </div>
+        
+        <div class="event-card">
+                        <img src="img/home/big-bend-on-the-north-saskatchewan.avif" alt="A bend in the North Saskatchewan River through Edmonton's River Valley">
+                        <div class="card-des">
+                            <p>Every Sunday, 7 am</p>
+                            <h3>River Valley Sunrise Hike</h3>
+                            <div class="location">
+                               <div class="location-left">
+                                    <svg class="svg-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14" fill="none">
+                                        <path d="M3.85 5.52553C3.85 3.84334 5.24344 2.4499 7 2.4499C8.75657 2.4499 10.15 3.84334 10.15 5.52553C10.15
+                                        6.52303 9.62938 7.74584 8.86157 8.96209C8.3055 9.82647 7.6831 10.6463 7 11.4143C6.31704 10.6462 5.69465 
+                                        9.82637 5.13844 8.96209C4.37063 7.74803 3.85 6.52303 3.85 5.52553ZM7 1.3999C4.68125 1.3999 2.8 3.24615 
+                                        2.8 5.52553C2.8 8.13521 5.42938 11.2633 6.5275 12.4555C6.587 12.5219 6.65984 12.5751 6.74125 12.6114C6.82267 
+                                        12.6478 6.91083 12.6666 7 12.6666C7.08917 12.6666 7.17734 12.6478 7.25876 12.6114C7.34017 12.5751 7.413 12.5219
+                                        7.4725 12.4555C8.57063 11.2633 11.2 8.13521 11.2 5.52553C11.2 3.24615 9.31875 1.3999 7 1.3999ZM6.3 5.5999C6.3 
+                                        5.41425 6.37375 5.2362 6.50503 5.10493C6.6363 4.97365 6.81435 4.8999 7 4.8999C7.18565 4.8999 7.3637 4.97365 7.49498 
+                                        5.10493C7.62625 5.2362 7.7 5.41425 7.7 5.5999C7.7 5.78555 7.62625 5.9636 7.49498 6.09488C7.3637 6.22615 7.18565
+                                        6.2999 7 6.2999C6.81435 6.2999 6.6363 6.22615 6.50503 6.09488C6.37375 5.9636 6.3 5.78555 6.3 5.5999ZM8.75 
+                                        5.5999C8.75 5.13577 8.56563 4.69065 8.23744 4.36247C7.90925 4.03428 7.46413 3.8499 7 3.8499C6.53587 3.8499 
+                                        6.09075 4.03428 5.76257 4.36247C5.43438 4.69065 5.25 5.13577 5.25 5.5999C5.25 6.06403 5.43438 6.50915 5.76257 
+                                        6.83734C6.09075 7.16553 6.53587 7.3499 7 7.3499C7.46413 7.3499 7.90925 7.16553 8.23744 6.83734C8.56563 6.50915 
+                                        8.75 6.06403 8.75 5.5999Z" fill="#7A92A4"/>
+                                    </svg>
+                            <p>River Valley Trails, varying start points</p>
+                            </div>
+                                    <a href="#">Free</a>
+                            </div>
+                        </div>
+                    </div>
+
+        <div class="event-card">
+                        <img src="img/events/local-hotels-finest-pool.avif" alt="A local hotel's pool in the Commonwealth Stadium">
+                        <div class="card-des">
+                            <p>Saturdays, 1 - 3 pm</p>
+                            <h3 class="place">Commonwealth Recreation Centre Open Swim</h3>
+                            <div class="location">
+                               <div class="location-left">
+                                    <svg class="svg-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14" fill="none">
+                                        <path d="M3.85 5.52553C3.85 3.84334 5.24344 2.4499 7 2.4499C8.75657 2.4499 10.15 3.84334 10.15 5.52553C10.15
+                                        6.52303 9.62938 7.74584 8.86157 8.96209C8.3055 9.82647 7.6831 10.6463 7 11.4143C6.31704 10.6462 5.69465 
+                                        9.82637 5.13844 8.96209C4.37063 7.74803 3.85 6.52303 3.85 5.52553ZM7 1.3999C4.68125 1.3999 2.8 3.24615 
+                                        2.8 5.52553C2.8 8.13521 5.42938 11.2633 6.5275 12.4555C6.587 12.5219 6.65984 12.5751 6.74125 12.6114C6.82267 
+                                        12.6478 6.91083 12.6666 7 12.6666C7.08917 12.6666 7.17734 12.6478 7.25876 12.6114C7.34017 12.5751 7.413 12.5219
+                                        7.4725 12.4555C8.57063 11.2633 11.2 8.13521 11.2 5.52553C11.2 3.24615 9.31875 1.3999 7 1.3999ZM6.3 5.5999C6.3 
+                                        5.41425 6.37375 5.2362 6.50503 5.10493C6.6363 4.97365 6.81435 4.8999 7 4.8999C7.18565 4.8999 7.3637 4.97365 7.49498 
+                                        5.10493C7.62625 5.2362 7.7 5.41425 7.7 5.5999C7.7 5.78555 7.62625 5.9636 7.49498 6.09488C7.3637 6.22615 7.18565
+                                        6.2999 7 6.2999C6.81435 6.2999 6.6363 6.22615 6.50503 6.09488C6.37375 5.9636 6.3 5.78555 6.3 5.5999ZM8.75 
+                                        5.5999C8.75 5.13577 8.56563 4.69065 8.23744 4.36247C7.90925 4.03428 7.46413 3.8499 7 3.8499C6.53587 3.8499 
+                                        6.09075 4.03428 5.76257 4.36247C5.43438 4.69065 5.25 5.13577 5.25 5.5999C5.25 6.06403 5.43438 6.50915 5.76257 
+                                        6.83734C6.09075 7.16553 6.53587 7.3499 7 7.3499C7.46413 7.3499 7.90925 7.16553 8.23744 6.83734C8.56563 6.50915 
+                                        8.75 6.06403 8.75 5.5999Z" fill="#7A92A4"/>
+                                    </svg>
+                            <p>Commonwealth Recreation Centre</p>
+                            </div>
+                                    <a href="#">Free</a>
+                            </div>
+                        </div>
+                    </div>             
+        </div>
+        <div class="flex-layout">
+        <div class="event-card">
+            <img src="img/events/small-venue-entertainers.avif" alt="An artist cat at work">
+                <div class="card-des">
+                    <span class="card-music">Music &amp; Arts</span>
+                        <p>Every Thursday, 8 pm</p>
+                        <h3 class="place">Live Blues at Buckingham Smokehouse</h3>
+                    <div class="location">
+                        <div class="location-left">
+                                    <svg class="svg-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14" fill="none">
+                                        <path d="M3.85 5.52553C3.85 3.84334 5.24344 2.4499 7 2.4499C8.75657 2.4499 10.15 3.84334 10.15 5.52553C10.15
+                                        6.52303 9.62938 7.74584 8.86157 8.96209C8.3055 9.82647 7.6831 10.6463 7 11.4143C6.31704 10.6462 5.69465 
+                                        9.82637 5.13844 8.96209C4.37063 7.74803 3.85 6.52303 3.85 5.52553ZM7 1.3999C4.68125 1.3999 2.8 3.24615 
+                                        2.8 5.52553C2.8 8.13521 5.42938 11.2633 6.5275 12.4555C6.587 12.5219 6.65984 12.5751 6.74125 12.6114C6.82267 
+                                        12.6478 6.91083 12.6666 7 12.6666C7.08917 12.6666 7.17734 12.6478 7.25876 12.6114C7.34017 12.5751 7.413 12.5219
+                                        7.4725 12.4555C8.57063 11.2633 11.2 8.13521 11.2 5.52553C11.2 3.24615 9.31875 1.3999 7 1.3999ZM6.3 5.5999C6.3 
+                                        5.41425 6.37375 5.2362 6.50503 5.10493C6.6363 4.97365 6.81435 4.8999 7 4.8999C7.18565 4.8999 7.3637 4.97365 7.49498 
+                                        5.10493C7.62625 5.2362 7.7 5.41425 7.7 5.5999C7.7 5.78555 7.62625 5.9636 7.49498 6.09488C7.3637 6.22615 7.18565
+                                        6.2999 7 6.2999C6.81435 6.2999 6.6363 6.22615 6.50503 6.09488C6.37375 5.9636 6.3 5.78555 6.3 5.5999ZM8.75 
+                                        5.5999C8.75 5.13577 8.56563 4.69065 8.23744 4.36247C7.90925 4.03428 7.46413 3.8499 7 3.8499C6.53587 3.8499 
+                                        6.09075 4.03428 5.76257 4.36247C5.43438 4.69065 5.25 5.13577 5.25 5.5999C5.25 6.06403 5.43438 6.50915 5.76257 
+                                        6.83734C6.09075 7.16553 6.53587 7.3499 7 7.3499C7.46413 7.3499 7.90925 7.16553 8.23744 6.83734C8.56563 6.50915 
+                                        8.75 6.06403 8.75 5.5999Z" fill="#7A92A4"/>
+                                    </svg>
+                            <p>Buckingham Smokehouse, Oliver</p>
+                            </div>
+                        <a href="#">Free</a>
+                    </div>
+                </div>
+            </div>
+        
+        <div class="event-card">
+            <img src="img/home/zombie-monster-figure.avif" alt="A zombie monster figure at Fort Edmonton Haunted Grounds">
+                <div class="card-des">
+                    <span class="card-season">Seasonal</span>
+                        <p class="time">First Sunday of each month, 9 am - 5 pm</p>
+                            <h3 class="place">Muttart Conservatory Free Admission Sunday</h3>
+                        <div class="location">
+                            <div class="location-left">
+                                    <svg class="svg-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14" fill="none">
+                                        <path d="M3.85 5.52553C3.85 3.84334 5.24344 2.4499 7 2.4499C8.75657 2.4499 10.15 3.84334 10.15 5.52553C10.15
+                                        6.52303 9.62938 7.74584 8.86157 8.96209C8.3055 9.82647 7.6831 10.6463 7 11.4143C6.31704 10.6462 5.69465 
+                                        9.82637 5.13844 8.96209C4.37063 7.74803 3.85 6.52303 3.85 5.52553ZM7 1.3999C4.68125 1.3999 2.8 3.24615 
+                                        2.8 5.52553C2.8 8.13521 5.42938 11.2633 6.5275 12.4555C6.587 12.5219 6.65984 12.5751 6.74125 12.6114C6.82267 
+                                        12.6478 6.91083 12.6666 7 12.6666C7.08917 12.6666 7.17734 12.6478 7.25876 12.6114C7.34017 12.5751 7.413 12.5219
+                                        7.4725 12.4555C8.57063 11.2633 11.2 8.13521 11.2 5.52553C11.2 3.24615 9.31875 1.3999 7 1.3999ZM6.3 5.5999C6.3 
+                                        5.41425 6.37375 5.2362 6.50503 5.10493C6.6363 4.97365 6.81435 4.8999 7 4.8999C7.18565 4.8999 7.3637 4.97365 7.49498 
+                                        5.10493C7.62625 5.2362 7.7 5.41425 7.7 5.5999C7.7 5.78555 7.62625 5.9636 7.49498 6.09488C7.3637 6.22615 7.18565
+                                        6.2999 7 6.2999C6.81435 6.2999 6.6363 6.22615 6.50503 6.09488C6.37375 5.9636 6.3 5.78555 6.3 5.5999ZM8.75 
+                                        5.5999C8.75 5.13577 8.56563 4.69065 8.23744 4.36247C7.90925 4.03428 7.46413 3.8499 7 3.8499C6.53587 3.8499 
+                                        6.09075 4.03428 5.76257 4.36247C5.43438 4.69065 5.25 5.13577 5.25 5.5999C5.25 6.06403 5.43438 6.50915 5.76257 
+                                        6.83734C6.09075 7.16553 6.53587 7.3499 7 7.3499C7.46413 7.3499 7.90925 7.16553 8.23744 6.83734C8.56563 6.50915 
+                                        8.75 6.06403 8.75 5.5999Z" fill="#7A92A4"/>
+                                    </svg>
+                            <p>Muttart Conservatory</p>
+                            </div>
+                            <a href="#">Free</a>
+                        </div>
+                    </div>
+                </div>
+        </div>
+    </section>
+  </main>
+
+<footer class="footer">
+    <div class="footer-container"> <!-- Start of footer-container -->
+        <div class="footer-top"> <!-- Only the logo and paragraph -->
+            <h2>Adventure<span class="text">YEG</span></h2>
+            <p>Your guide to Edmonton's best events, festivals, and seasonal celebrations — all year round.</p>
+        </div>
+
+    <div class="footer-container-list"> 
+        <div class="footer-list"> <!-- List of events, seasonal, and festivals -->
+            <div class="footer-item"> <!-- Flexing it with unordered list -->
+            <h3>EVENTS</h3>
+                <ul>
+                    <li><a href="#">Free Events</a></li>
+                    <li><a href="#">Family Friendly</a></li>
+                    <li><a href="#">Outdoor Adventures</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-list">
+            <h3>SEASONAL</h3>
+            <div class="footer-item">
+                <ul>
+                    <li><a href="#">Fall and Halloween</a></li>
+                    <li><a href="#">Winter Festivities</a></li>
+                    <li><a href="#">Summer Activities</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-list">
+            <h3>FESTIVALS</h3>
+            <div class="footer-item">
+                <ul>
+                    <li><a href="#">Food and Drink</a></li>
+                    <li><a href="#">Music and Arts</a></li>
+                    <li><a href="#">Cultural</a></li>
+                </ul>
+            </div>
+        </div>
+    </div> <!-- End of Footer Container -->
+
+        <div class="footer-bottom"> <!-- Footer has a copyright and privacy and accessibiltiy -->
+            <p>&copy; 2026 Adventure YEG. Fictional content for educational purposes.</p>
+            <p>Privacy · Accessibility</p>
+        </div>
+    </div> <!-- End of Footer Container -->
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

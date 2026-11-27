@@ -1,0 +1,252 @@
+:root {
+    /* Brand Colour */
+	--teal: #0f5f6b;
+	--teal-dark: #0a4852;
+	--teal-light: #e6f4f6;
+	--purple: #513052;
+	--purple-dark: #3b2239;
+	--purple-light: #f2eaf2;
+	--pink: #ffb9b9;
+	--pink-dark: #e88080;
+	--off-white: #fdeae3;
+	--error: #b91c1c;
+	--error-bg: #fef2f2;
+	--body: #180e18;
+	--body-muted: #5c4a5c;
+	--surface: #fff;
+	--border: #d4c5d4;
+	--focus: #0f5f6b;
+
+    /* Events - Teal */
+    --ev-base: #096476;
+	--ev-subtle: #ddf0f6;
+	--ev-bright: #34b8d8;
+	--ev-dark: #0a2430;
+
+    /* Featured - Yellow */
+    --ft-base: #7c5a00;
+	--ft-subtle: #fef4dc;
+	--ft-bright: #f0b430;
+	--ft-dark: #241800;
+
+    /* Seasonal - Green */
+    --se-base: #206e0c;
+	--se-subtle: #e2f4dc;
+	--se-bright: #70c43c;
+	--se-dark: #0e2208;
+
+	/* Festivals - Orange */
+	--fe-dark: #280C04;
+	--fe-base: #B03E0E;
+	--fe-bright: #B03E0E;
+	--fe-subtle: #FAEAE4;
+
+    /* Music - Purple */
+    --mu-base: #5b2e9c;
+	--mu-subtle: #eee4f8;
+	--mu-bright: #a86ce4;
+	--mu-dark: #1a0830;
+
+    /* Navigation */
+    --nav-bg: #0e1820;
+	--nav-text: #e2ecf4;
+	--nav-muted: #7a92a4;
+
+    /* Neutrals: Dark */
+    --bg: #0c1219;
+	--surface: #18232e;
+	--text: #e2ecf4;
+	--text-muted: #7a92a4;
+	--border: #1c2c3a;
+
+	/* Typography */
+	--body: "Inter", sans-serif;
+	--heading: "Outfit Bold", sans-serif;
+}
+
+/* Focus Visible */
+
+.site-header:focus-visible,
+.site-logo:focus-visible,
+.nav-bar:focus-visible {
+    outline: 3px solid var(--ev-bright);
+    outline-offset: 3px;
+	border-radius: 0.1875rem;
+}
+
+.nav-trigger:focus-visible,
+.nav-link:focus-visible {
+	border: 3px solid var(--ev-bright);
+	outline: 3px solid var(--ev-bright);
+    outline-offset: 3px;	
+}
+
+.menu-card-link:focus-visible,
+.featured-event:focus-visible {
+	outline: 3px solid var(--ev-bright);
+	background: var(--bg);
+    transition: 0.2s ease-in;
+}
+
+.primary:focus-visible,
+.ghost:focus-visible {
+	outline: 3px solid var(--ev-bright);
+    outline-offset: 3px;	
+}
+
+.card a:focus-visible {
+	outline: 3px solid var(--ev-bright);
+    outline-offset: 3px;
+	border-radius: 3px;
+}
+
+.card-2 a:focus-visible {
+	outline: 3px solid var(--se-bright);
+    outline-offset: 3px;
+	border-radius: 3px;
+}
+
+.card-3 a:focus-visible {
+	outline: 3px solid var(--fe-bright);
+    outline-offset: 3px;
+	border-radius: 3px;
+}
+
+.location a:focus-visible {
+	outline: 3px solid var(--ev-bright);
+    outline-offset: 3px;
+}
+
+.free:focus-visible {
+	outline: 3px solid var(--ev-bright);
+    outline-offset: 3px;
+}
+
+.free-events:focus-visible {
+	outline: 3px solid var(--ev-bright);
+    outline-offset: 3px;
+}
+
+.footer-item li a:focus-visible {
+	outline: 3px solid var(--ev-bright);
+    outline-offset: 3px;
+}
+
+/* Hover */
+.nav-trigger:hover,
+.nav-link:hover {
+  border-bottom: 2px solid var(--ev-bright);
+  transition: 0.2s ease-in;
+}
+
+.menu-card-link:hover,
+.featured-event:hover {
+	background: var(--bg);
+    transition: 0.2s ease-in;
+}
+
+.primary:hover {
+    background: #52CCEC;
+}
+
+.ghost:hover {
+    border: 2px solid #FFFFFF;
+}
+
+.event-card:hover {
+    border: 2px solid var(--ev-bright);
+    transition: 0.2s ease-in;
+}
+
+.free-events:hover {
+	background: #0A7A8C;
+	transition: 0.2s ease-in;
+}
+
+.card:hover {
+	border-top: 4px solid var(--ev-bright);
+	border-right: 1px solid var(--ev-bright);
+	border-bottom: 1px solid var(--ev-bright);
+	border-left: 1px solid var(--ev-bright);
+	transition: 0.3s ease-in-out;
+}
+
+.card-2:hover {
+	border-top: 4px solid var(--se-bright);
+	border-right: 1px solid var(--se-bright);
+	border-bottom: 1px solid var(--se-bright);
+	border-left: 1px solid var(--se-bright);
+	transition: 0.3s ease-in-out;
+}
+
+.card-3:hover {
+	border-top: 4px solid var(--fe-bright);
+	border-right: 1px solid var(--fe-bright);
+	border-bottom: 1px solid var(--fe-bright);
+	border-left: 1px solid var(--fe-bright);
+	transition: 0.3s ease-in-out;
+}
+
+.location a:hover{
+	color: var(--ev-dark);
+	background-color: var(--ev-bright);
+	transition: 0.2s ease-in;
+}
+
+.free:hover {
+	color: var(--ev-dark);
+	background-color: var(--ev-bright);
+	transition: 0.2s ease-in;
+}
+
+.footer-item li:hover {
+	color: var(--ev-bright);
+	transition: 0.2s ease-in;
+}
+
+/* Colors */
+.green-text {
+	color: var(--se-bright);
+}
+
+.ev {
+	border-top: 2px solid var(--ev-bright);
+}
+
+.se {
+	border-top: 2px solid var(--se-bright);
+}
+
+.fe {
+	border-top: 2px solid var(--fe-bright);
+}
+
+.green:hover {
+	border-bottom: 2px solid var(--se-bright);;
+}
+
+.orange:hover {
+	border-bottom: 2px solid var(--fe-bright);;
+}
+
+.event-tag-blue {
+	color: var(--ev-bright);
+}
+
+.event-tag-green {
+	color: var(--se-bright);
+}
+
+.event-tag-orange {
+	color: var(--fe-bright);
+}
+
+nav[aria-label="Breadcrumbs"] .green {
+	color: var(--se-bright);
+	}
+
+nav[aria-label="Breadcrumbs"] a:focus-visible {
+  	outline: 3px solid var(--ev-bright);
+	outline-offset: 3px;
+	border-radius: 2px;
+}
